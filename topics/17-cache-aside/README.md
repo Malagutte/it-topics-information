@@ -83,4 +83,4 @@ Costs:
 
 ---
 
-[Previous: Retry with Backoff](../16-retry-with-backoff/README.md) | [Index](../../README.md) | [Next: Idempotency](../18-idempotency/README.md)
+[Previous: Retry with Backoff](../16-retry-with-backoff/README.md) | [Index](../README.md) | [Next: Idempotency](../18-idempotency/README.md)

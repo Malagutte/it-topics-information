@@ -61,4 +61,4 @@ Costs:
 
 ---
 
-[Previous: Idempotency](../18-idempotency/README.md) | [Index](../../README.md) | [Next: Saga](../20-saga/README.md)
+[Previous: Idempotency](../18-idempotency/README.md) | [Index](../README.md) | [Next: Saga](../20-saga/README.md)

@@ -72,4 +72,4 @@ Costs:
 
 ---
 
-[Previous: When Not to Use a Pattern](../28-when-not-to-use-a-pattern/README.md) | [Index](../../README.md)
+[Previous: When Not to Use a Pattern](../28-when-not-to-use-a-pattern/README.md) | [Index](../README.md)

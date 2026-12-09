@@ -57,4 +57,4 @@ Costs:
 
 ---
 
-[Previous: Event-Driven Architecture](../09-event-driven-architecture/README.md) | [Index](../../README.md) | [Next: Point-to-Point Queues](../11-point-to-point-queues/README.md)
+[Previous: Event-Driven Architecture](../09-event-driven-architecture/README.md) | [Index](../README.md) | [Next: Point-to-Point Queues](../11-point-to-point-queues/README.md)

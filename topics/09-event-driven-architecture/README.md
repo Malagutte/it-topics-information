@@ -65,4 +65,4 @@ Costs:
 
 ---
 
-[Previous: API Gateway](../08-api-gateway/README.md) | [Index](../../README.md) | [Next: Publish/Subscribe](../10-publish-subscribe/README.md)
+[Previous: API Gateway](../08-api-gateway/README.md) | [Index](../README.md) | [Next: Publish/Subscribe](../10-publish-subscribe/README.md)

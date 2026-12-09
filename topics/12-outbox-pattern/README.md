@@ -90,4 +90,4 @@ Costs:
 
 ---
 
-[Previous: Point-to-Point Queues](../11-point-to-point-queues/README.md) | [Index](../../README.md) | [Next: CQRS](../13-cqrs/README.md)
+[Previous: Point-to-Point Queues](../11-point-to-point-queues/README.md) | [Index](../README.md) | [Next: CQRS](../13-cqrs/README.md)

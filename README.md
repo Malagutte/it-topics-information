@@ -1,5 +1,7 @@
 # IT Topics Information
 
+**Read it as a website:** https://malagutte.github.io/it-topics-information/
+
 Study notes on 29 software architecture and backend patterns. Each topic has its own README with an explanation, a diagram, an example where it helps, guidance on when to use or avoid it, and a few questions to test yourself.
 
 The topics are listed in a sensible study order, from the basic shape of an application to distribution, data scaling and the judgement of when to use any of this.
@@ -41,16 +43,42 @@ The topics are listed in a sensible study order, from the basic shape of an appl
 ## How the repository is organised
 
 ```text
-README.md
-LICENSE
+README.md                 this page (GitHub view)
 topics/
+  README.md               home page of the website
   01-monolith/README.md
-  02-client-server/README.md
   ...
   29-evolve-gradually/README.md
+i18n/pt-BR/               Portuguese (Brazil) translations
+docusaurus.config.ts      website configuration (Docusaurus)
 ```
 
 Diagrams are written in [Mermaid](https://mermaid.js.org/) and render directly on GitHub. Code examples use Java and Spring Boot, with Resilience4j for resilience topics.
+
+## Website
+
+The notes are published with [Docusaurus](https://docusaurus.io/). Every push to `main` rebuilds the site and deploys it to GitHub Pages through `.github/workflows/deploy.yml`.
+
+To run it locally (Node.js 20 or newer):
+
+```bash
+npm install
+npm start               # English
+npm run start:pt        # Portuguese (Brazil)
+npm run build           # full build of every language, checks for broken links
+```
+
+## Translations
+
+English is the source language. A translated page lives at the same relative path under `i18n/<locale>/docusaurus-plugin-content-docs/current/`. For example, the Portuguese version of `topics/13-cqrs/README.md` is:
+
+```text
+i18n/pt-BR/docusaurus-plugin-content-docs/current/13-cqrs/README.md
+```
+
+A page that has not been translated yet is shown in English on the translated site, so translations can be added one topic at a time. Interface labels (navbar, footer, sidebar) are in the JSON files under `i18n/pt-BR/`.
+
+To add another language, add its code to `i18n.locales` in `docusaurus.config.ts`, then run `npm run write-translations -- --locale <code>` and create the translated pages as above.
 
 ## Sources
 

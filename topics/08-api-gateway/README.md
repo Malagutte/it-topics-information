@@ -59,4 +59,4 @@ Costs:
 
 ---
 
-[Previous: Modular Monolith](../07-modular-monolith/README.md) | [Index](../../README.md) | [Next: Event-Driven Architecture](../09-event-driven-architecture/README.md)
+[Previous: Modular Monolith](../07-modular-monolith/README.md) | [Index](../README.md) | [Next: Event-Driven Architecture](../09-event-driven-architecture/README.md)

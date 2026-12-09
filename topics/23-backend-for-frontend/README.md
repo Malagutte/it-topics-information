@@ -60,4 +60,4 @@ Costs:
 
 ---
 
-[Previous: Anti-Corruption Layer](../22-anti-corruption-layer/README.md) | [Index](../../README.md) | [Next: Sidecar](../24-sidecar/README.md)
+[Previous: Anti-Corruption Layer](../22-anti-corruption-layer/README.md) | [Index](../README.md) | [Next: Sidecar](../24-sidecar/README.md)

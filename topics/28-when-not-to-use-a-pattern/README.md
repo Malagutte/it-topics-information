@@ -65,4 +65,4 @@ Costs:
 
 ---
 
-[Previous: Replication vs Sharding](../27-replication-vs-sharding/README.md) | [Index](../../README.md) | [Next: Evolve Gradually](../29-evolve-gradually/README.md)
+[Previous: Replication vs Sharding](../27-replication-vs-sharding/README.md) | [Index](../README.md) | [Next: Evolve Gradually](../29-evolve-gradually/README.md)

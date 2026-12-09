@@ -62,4 +62,4 @@ Costs:
 
 ---
 
-[Previous: Monolith](../01-monolith/README.md) | [Index](../../README.md) | [Next: Layered Architecture](../03-layered-architecture/README.md)
+[Previous: Monolith](../01-monolith/README.md) | [Index](../README.md) | [Next: Layered Architecture](../03-layered-architecture/README.md)

@@ -87,4 +87,4 @@ Costs:
 
 ---
 
-[Previous: Read Replicas](../14-read-replicas/README.md) | [Index](../../README.md) | [Next: Retry with Backoff](../16-retry-with-backoff/README.md)
+[Previous: Read Replicas](../14-read-replicas/README.md) | [Index](../README.md) | [Next: Retry with Backoff](../16-retry-with-backoff/README.md)

@@ -62,4 +62,4 @@ Costs:
 
 ---
 
-[Previous: Sidecar](../24-sidecar/README.md) | [Index](../../README.md) | [Next: Sharding](../26-sharding/README.md)
+[Previous: Sidecar](../24-sidecar/README.md) | [Index](../README.md) | [Next: Sharding](../26-sharding/README.md)

@@ -64,4 +64,4 @@ Costs:
 
 ---
 
-[Previous: Request-Response](../06-request-response/README.md) | [Index](../../README.md) | [Next: API Gateway](../08-api-gateway/README.md)
+[Previous: Request-Response](../06-request-response/README.md) | [Index](../README.md) | [Next: API Gateway](../08-api-gateway/README.md)

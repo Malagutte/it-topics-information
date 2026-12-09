@@ -62,4 +62,4 @@ Costs:
 
 ---
 
-[Previous: Publish/Subscribe](../10-publish-subscribe/README.md) | [Index](../../README.md) | [Next: Outbox Pattern](../12-outbox-pattern/README.md)
+[Previous: Publish/Subscribe](../10-publish-subscribe/README.md) | [Index](../README.md) | [Next: Outbox Pattern](../12-outbox-pattern/README.md)
