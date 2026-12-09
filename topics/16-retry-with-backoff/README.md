@@ -90,4 +90,4 @@ Costs:
 
 ---
 
-[Previous: Circuit Breaker](../15-circuit-breaker/README.md) | [Index](../../README.md) | [Next: Cache-Aside](../17-cache-aside/README.md)
+[Previous: Circuit Breaker](../15-circuit-breaker/README.md) | [Index](../README.md) | [Next: Cache-Aside](../17-cache-aside/README.md)

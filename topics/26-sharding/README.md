@@ -66,4 +66,4 @@ Costs:
 
 ---
 
-[Previous: Service Discovery](../25-service-discovery/README.md) | [Index](../../README.md) | [Next: Replication vs Sharding](../27-replication-vs-sharding/README.md)
+[Previous: Service Discovery](../25-service-discovery/README.md) | [Index](../README.md) | [Next: Replication vs Sharding](../27-replication-vs-sharding/README.md)

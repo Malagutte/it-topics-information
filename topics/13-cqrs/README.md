@@ -60,4 +60,4 @@ Costs:
 
 ---
 
-[Previous: Outbox Pattern](../12-outbox-pattern/README.md) | [Index](../../README.md) | [Next: Read Replicas](../14-read-replicas/README.md)
+[Previous: Outbox Pattern](../12-outbox-pattern/README.md) | [Index](../README.md) | [Next: Read Replicas](../14-read-replicas/README.md)

@@ -62,4 +62,4 @@ Costs:
 
 ---
 
-[Previous: Backend for Frontend](../23-backend-for-frontend/README.md) | [Index](../../README.md) | [Next: Service Discovery](../25-service-discovery/README.md)
+[Previous: Backend for Frontend](../23-backend-for-frontend/README.md) | [Index](../README.md) | [Next: Service Discovery](../25-service-discovery/README.md)

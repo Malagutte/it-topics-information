@@ -59,4 +59,4 @@ Costs:
 
 ---
 
-[Previous: CRUD](../05-crud/README.md) | [Index](../../README.md) | [Next: Modular Monolith](../07-modular-monolith/README.md)
+[Previous: CRUD](../05-crud/README.md) | [Index](../README.md) | [Next: Modular Monolith](../07-modular-monolith/README.md)

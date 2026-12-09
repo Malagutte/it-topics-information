@@ -72,4 +72,4 @@ Costs:
 
 ---
 
-[Previous: Sharding](../26-sharding/README.md) | [Index](../../README.md) | [Next: When Not to Use a Pattern](../28-when-not-to-use-a-pattern/README.md)
+[Previous: Sharding](../26-sharding/README.md) | [Index](../README.md) | [Next: When Not to Use a Pattern](../28-when-not-to-use-a-pattern/README.md)

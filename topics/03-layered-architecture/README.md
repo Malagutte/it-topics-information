@@ -89,4 +89,4 @@ Costs:
 
 ---
 
-[Previous: Client-Server](../02-client-server/README.md) | [Index](../../README.md) | [Next: Vertical Slice](../04-vertical-slice/README.md)
+[Previous: Client-Server](../02-client-server/README.md) | [Index](../README.md) | [Next: Vertical Slice](../04-vertical-slice/README.md)

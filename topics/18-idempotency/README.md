@@ -90,4 +90,4 @@ Costs:
 
 ---
 
-[Previous: Cache-Aside](../17-cache-aside/README.md) | [Index](../../README.md) | [Next: Strangler Fig](../19-strangler-fig/README.md)
+[Previous: Cache-Aside](../17-cache-aside/README.md) | [Index](../README.md) | [Next: Strangler Fig](../19-strangler-fig/README.md)

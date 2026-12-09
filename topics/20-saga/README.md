@@ -65,4 +65,4 @@ Costs:
 
 ---
 
-[Previous: Strangler Fig](../19-strangler-fig/README.md) | [Index](../../README.md) | [Next: Event Sourcing](../21-event-sourcing/README.md)
+[Previous: Strangler Fig](../19-strangler-fig/README.md) | [Index](../README.md) | [Next: Event Sourcing](../21-event-sourcing/README.md)

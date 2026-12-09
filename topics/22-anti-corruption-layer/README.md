@@ -82,4 +82,4 @@ Costs:
 
 ---
 
-[Previous: Event Sourcing](../21-event-sourcing/README.md) | [Index](../../README.md) | [Next: Backend for Frontend](../23-backend-for-frontend/README.md)
+[Previous: Event Sourcing](../21-event-sourcing/README.md) | [Index](../README.md) | [Next: Backend for Frontend](../23-backend-for-frontend/README.md)

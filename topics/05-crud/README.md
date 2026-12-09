@@ -90,4 +90,4 @@ Costs:
 
 ---
 
-[Previous: Vertical Slice](../04-vertical-slice/README.md) | [Index](../../README.md) | [Next: Request-Response](../06-request-response/README.md)
+[Previous: Vertical Slice](../04-vertical-slice/README.md) | [Index](../README.md) | [Next: Request-Response](../06-request-response/README.md)
